@@ -18,15 +18,15 @@ A User object is returned upon a request to fetch a user via **`ropi`**.
 *Example:*
 ```lua
 {
-	name = "ExampleRobloxUser123",
-	displayName = "Example",
-	id = 123456789,
-	description = "Hi! I made this account as an example for ropi.",
-	avatar = "https://t0.robloxcdn.com/Tg3OD132OTg0N4zg5MzQ16MjQz346MjM0OQ.png",
+	name = "NickyPlayz2011",
+	displayName = "Troptop",
+	id = 1038671897,
+	description = "colombiano ☕💖",
+	avatar = "https://t3.rbxcdn.com/30DAY-AvatarHeadshot-C0EB12559509C7A1083480199042BFEA-Png",
 	verified = false,
 	banned = false,
-	created = 1738859729,
+	created = 1555162890.283,
 	profile = "https://roblox.com/users/123456789/profile",
-	hyperlink = "[ExampleRobloxUser123](https://roblox.com/users/123456789/profile)"
+	hyperlink = "[NickyPlayz2011](https://roblox.com/users/1038671897/profile)"
 }
 ```
